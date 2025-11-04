@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web</title>
+</head>
+<body>
+    
+    <main>
+        <nav class="nav">
+            <div class="logo"><img loading="lazy" src="img/logo.png" alt="grab"></div>
+            
+            <div class="hamburger">
+                <svg width="35px" height="35px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6H20M4 12H20M4 18H20" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <ul class="nav-links">
+                <li class="close-btn">
+                    <svg width="30px" height="30px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </li>
+                <li class="nav-home"><a href="#home">HOME</a></li>
+                <li class="nav-about"><a href="#about">ABOUT</a></li>
+                <li class="nav-service"><a href="#services">SERVICE</a></li>
+            </ul>
+        </nav>
+
+        <section class="home" id="home">
+            <div class="main">
+                <h1><span>G</span>RAB</h1>
+                <p>Grab, super app andalan Indonesia, dirancang untuk mempermudah kehidupan urban. Nikmati kemudahan bertransportasi dengan GoRide & GoCar, jelajahi kuliner favorit via GoFood, dan lakukan transaksi nontunai praktis menggunakan GoPay. Satu aplikasi untuk segala solusi.</p>
+                <div class="buttons">
+                    <button>Mulai</button>
+                    <button>Register</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-container">
+                <div class="about-image">
+                    <img loading="lazy" src="img/driver.jpg" alt="Layanan Gojek">
+                </div>
+                <div class="about-text">
+                    <h2>Satu Aplikasi, Sejuta Solusi</h2>
+                    <p>
+                        Grab lahir dari keyakinan bahwa teknologi dapat meningkatkan kualitas hidup dan membuka jalan bagi jutaan orang untuk meraih peluang. Kami menghubungkan pengguna dengan jutaan mitra driver, merchant, dan penyedia layanan lainnya, memberdayakan ekonomi lokal dan membawa kemudahan langsung ke genggaman Anda.
+                    </p>
+                    <a href="#" class="btn-secondary about-btn">Pelajari Lebih Lanjut</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <h2>Layanan Andalan Kami</h2>
+            <div class="service-cards">
+                <div class="card">
+                    <div class="card-icon">
+                        <img loading="lazy" src="img/deliver.jpg" alt="GoRide Icon">
+                    </div>
+                    <h3>GoRide & GoCar</h3>
+                    <p>Solusi transportasi cepat dan aman untuk mengantar Anda ke mana saja, kapan saja.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                         <img loading="lazy" src="https://cdn-icons-png.flaticon.com/512/857/857681.png" alt="GoFood Icon">
+                    </div>
+                    <h3>GoFood</h3>
+                    <p>Pesan makanan favorit dari ribuan restoran dan nikmati hidangan tanpa perlu keluar rumah.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                         <img loading="lazy" src="https://cdn1.iconfinder.com/data/icons/things-3/24/qr-512.png" alt="GoPay Icon">
+                    </div>
+                    <h3>GoPay</h3>
+                    <p>Dompet digital praktis untuk semua transaksi, mulai dari bayar ojek hingga belanja online.</p>
+                </div>
+                <div class="bg"></div>
+            </div>
+        </section>
+
+        <section class="spin-card">
+            <h2>Berbagai Produk Dari Kami</h2>
+            <div class="banner">
+                <div class="slider" style="--quantity: 8">
+                    <div class="item" style="--position: 1"><img src="img/merchant1.png"/></div>
+                    <div class="item" style="--position: 2"><img src="img/merchant2.png"/></div>
+                    <div class="item" style="--position: 3"><img src="img/merchant3.png"/></div>
+                    <div class="item" style="--position: 4"><img src="img/merchant4.png"/></div>
+                    <div class="item" style="--position: 5"><img src="img/merchant1.png"/></div>
+                    <div class="item" style="--position: 6"><img src="img/merchant2.png"/></div>
+                    <div class="item" style="--position: 7"><img src="img/merchant3.png"/></div>
+                    <div class="item" style="--position: 8"><img src="img/merchant4.png"/></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="how-it-works">
+            <h2>Mulai dalam 3 Langkah Mudah</h2>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Unduh Aplikasi</h3>
+                    <p>Dapatkan aplikasi Gojek gratis dari App Store atau Google Play Store.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Pesan Layanan</h3>
+                    <p>Pilih layanan yang Anda butuhkan, mulai dari transportasi hingga pesan antar makanan.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Nikmati Kemudahan</h3>
+                    <p>Mitra kami siap membantu menyelesaikan kebutuhan harian Anda dengan cepat.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="partner" id="partner">
+            <h2>Lebih dari Sekadar Aplikasi. <br> Jadilah Bagian dari Perubahan.</h2>
+            <p class="partner-subtitle">Bergabunglah dengan jutaan mitra yang telah merasakan dampak positif bersama Gojek.</p>
+            <div class="partner-options">
+                <div class="partner-card driver">
+                    <div class="partner-overlay">
+                        <h3>Jadi Mitra Driver</h3>
+                        <p>Dapatkan kebebasan mengatur waktu dan penghasilan tambahan. Daftar sekarang!</p>
+                        <a href="#" class="btn-partner">Daftar Driver</a>
+                    </div>
+                </div>
+                <div class="partner-card merchant">
+                     <div class="partner-overlay">
+                        <h3>Jadi Mitra Usaha</h3>
+                        <p>Kembangkan bisnis kuliner Anda dan jangkau lebih banyak pelanggan via GoFood.</p>
+                        <a href="#" class="btn-partner">Daftar Usaha</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>Tunggu Apa Lagi?</h2>
+            <p>Unduh aplikasi Grab sekarang dan nikmati kemudahan dalam genggamanmu.</p>
+            <div class="cta-buttons">
+                <a href="#" class="app-button">
+                    <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/2560px-Download_on_the_App_Store_Badge.svg.png" alt="Download on the App Store">
+                </a>
+                <a href="#" class="app-button">
+                    <img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/2560px-Google_Play_Store_badge_EN.svg.png" alt="Get it on Google Play">
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Gojek</h3>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Pusat Bantuan</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Produk</h3>
+                <ul>
+                    <li><a href="#">GoRide</a></li>
+                    <li><a href="#">GoCar</a></li>
+                    <li><a href="#">GoFood</a></li>
+                    <li><a href="#">GoPay</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Gabung</h3>
+                <ul>
+                    <li><a href="#">Mitra Driver</a></li>
+                    <li><a href="#">Mitra Usaha</a></li>
+                </ul>
+            </div>
+            <div class="footer-col social-media">
+                <h3>Ikuti Kami</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PT Gojek Indonesia. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
